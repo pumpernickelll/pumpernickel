@@ -1,0 +1,1 @@
+import{y as e,zt as t}from"./index-CGyqtDz5.js";import{BodyExplorer as n}from"./Body-BR2exdm_.js";var r=t();function i(){return(0,r.jsx)(e,{title:`Muskeln · Diese Woche`,className:`muscle-week-page`,children:(0,r.jsx)(n,{week:!0})})}export{i as MuscleWeekPage};
